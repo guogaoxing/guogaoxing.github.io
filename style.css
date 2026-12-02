@@ -439,14 +439,16 @@ a:hover { text-decoration: underline; }
 }
 .timeline li {
   display: grid;
-  grid-template-columns: 140px 1fr;
+  grid-template-columns: 155px 1fr;
   gap: 1rem;
   padding: 0.9rem 1.15rem;
+  margin-bottom: 0.75rem;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
+.timeline li:last-child { margin-bottom: 0; }
 .tl-year {
   font-weight: 700;
   font-size: 0.88rem;
