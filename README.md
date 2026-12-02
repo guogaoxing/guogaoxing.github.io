@@ -1,6 +1,6 @@
 # Gaoxing Guo (郭高星) — Academic Homepage
 
-Live site: **https://guogaoxing.github.io**
+Live site: **https://guogaoxing.github.io** · ORCID: **[0009-0000-6906-2304](https://orcid.org/0009-0000-6906-2304)**
 
 Graduate Researcher at the **Research Institute of Intelligent Complex Systems (IICS), Fudan University**, Shanghai, China.
 
